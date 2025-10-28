@@ -1,0 +1,15 @@
+User-agent: Yandex
+Allow: /
+Disallow: /admin/
+Disallow: /tmp/
+Disallow: /private/
+Crawl-delay: 1
+
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /tmp/
+Disallow: /private/
+
+Sitemap: https://срочные-услуги.рф/sitemap.xml
+Host: https://срочные-услуги.рф
